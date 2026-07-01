@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <!-- saved from url=(0081)https://id-professional-%2D7f19da0c-b791-4126-8bd5-f99619d85d8b.thurazaw.portfolio/index.html -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thura Zaw | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #141414;
+            --medium-gray: #2a2a2a;
+            --red: #c8102e;
+            --red-light: #e50914;
+            --blue: #2563eb;
+            --blue-light: #3b82f6;
+            --white: #ffffff;
+            --light-blue: #e6f2ff;
+            --soft-blue: #d0e8ff;
+            --sky-blue: #b8daff;
+            --text-dark: #1a1a2e;
+            --text-body: #4a4a68;
+            --text-muted: #6b6b8b;
+            --border-light: #c8dfff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-blue);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-light);
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(37, 99, 235, 0.08);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-dark);
+        }
+
+        .logo span {
+            color: var(--red);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--blue);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--blue);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--white) 0%, var(--light-blue) 60%, var(--soft-blue) 100%);
+            padding: 8rem 0 6rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            color: var(--text-dark);
+        }
+
+        .hero h1 span {
+            color: var(--red);
+        }
+
+        .hero-tagline {
+            font-size: 1.25rem;
+            color: var(--text-body);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-line {
+            width: 80px;
+            height: 4px;
+            background-color: var(--red);
+            margin: 0 auto;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-dark);
+        }
+
+        .section-title span {
+            color: var(--red);
+        }
+
+        .section-subtitle {
+            color: var(--text-body);
+            font-size: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-line {
+            width: 50px;
+            height: 3px;
+            background-color: var(--blue);
+            margin-bottom: 2.5rem;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+        .about-image {
+            width: 100%;
+            max-width: 280px;
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--light-blue) 0%, var(--soft-blue) 100%);
+            border-radius: 50%;
+            border: 4px solid var(--blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--blue);
+            margin: 0 auto;
+        }
+
+        .about-text h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .about-text p {
+            color: var(--text-body);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .about-text strong {
+            color: var(--text-dark);
+        }
+
+        /* Skills Section */
+        .skills {
+            background-color: var(--light-blue);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: var(--white);
+            border: 1px solid var(--border-light);
+            padding: 2rem;
+            border-radius: 4px;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.06);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.12);
+        }
+
+        .skill-card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--blue);
+        }
+
+        .skill-card ul li {
+            color: var(--text-body);
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .skill-card ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--red);
+        }
+
+        /* Achievements Section */
+        .achievements {
+            background-color: var(--white);
+        }
+
+        .achievements-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .achievement-item {
+            display: flex;
+            gap: 1.5rem;
+            background-color: var(--light-blue);
+            padding: 1.5rem;
+            border-left: 4px solid var(--blue);
+            border-radius: 4px;
+        }
+
+        .achievement-year {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--blue);
+            min-width: 80px;
+        }
+
+        .achievement-content h4 {
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .achievement-content p {
+            color: var(--text-body);
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--light-blue);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .contact-info p {
+            color: var(--text-body);
+            margin-bottom: 2rem;
+        }
+
+        .contact-links {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background-color: var(--white);
+            padding: 1.25rem;
+            border: 1px solid var(--border-light);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.06);
+        }
+
+        .contact-link:hover {
+            border-color: var(--blue);
+            background-color: var(--soft-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.12);
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            background-color: var(--blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .contact-link div h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            color: var(--text-dark);
+        }
+
+        .contact-link div p {
+            color: var(--text-body);
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--white);
+            border-top: 1px solid var(--border-light);
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: var(--red);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 5rem 0 4rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-tagline {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-image {
+                max-width: 200px;
+            }
+
+            .achievement-item {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .achievement-year {
+                min-width: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-link {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">THURA<span>.</span>ZAW</div>
+                <nav>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Thura <span>Zaw</span></h1>
+            <p class="hero-tagline">A passionate boy who came from Myanmar to chase his dreams with strong ambitions.</p>
+            <div class="hero-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="section-line"></div>
+            <div class="about-content">
+                <div class="about-image">
+    <img src="myphoto.jpeg" alt="Thura Zaw">
+</div>
+                <div class="about-text">
+                    <h3>Strong Willingness. Passionate Mindset.</h3>
+                    <p>Hello, I am <strong>Thura Zaw</strong>, and I am currently pursuing a Diploma in Information Technology at UNITAR International University. I have a strong interest in web development and enjoy creating simple, responsive, and user-friendly websites using HTML and CSS.</p>
+
+                    <p>Throughout my studies, I have developed skills in web design, problem-solving, and teamwork through various assignments and projects. I am always eager to learn new technologies and continuously improve my programming knowledge.</p>
+                    <p>My goal is to become a professional web developer and contribute to meaningful projects that provide practical solutions for users. I believe that dedication, continuous learning, and a positive attitude are the keys to achieving success in my career.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills &amp; <span>Expertise</span></h2>
+            <div class="section-line"></div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h4>Web Development</h4>
+                    <ul>
+                        <li>Cloud Admistration&amp; Virtual machine control</li>
+                        <li>CSS Development &amp; Responsive Design</li>
+                        <li>HTML Fundamentals</li>
+                        <li>Basic Web Page Structure</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h4>Design &amp; Styling</h4>
+                    <ul>
+                        <li>CSS Layouts (Flexbox &amp; Grid)</li>
+                        <li>Color Scheme &amp; Typography</li>
+                        <li>Visual Consistency</li>
+                        <li>Mobile-game UI Design</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h4>Professional Mindset</h4>
+                    <ul>
+                        <li>Strong Communication</li>
+                        <li>Problem-Solving Attitude</li>
+                        <li>Leading skill</li>
+                        <li>Team Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements &amp; <span>Milestones</span></h2>
+            <div class="section-line"></div>
+            <div class="achievements-list">
+                <div class="achievement-item">
+                    <div class="achievement-year">2026</div>
+                    <div class="achievement-content">
+                        <h4>Completed Web Development Foundation</h4>
+                        <p>Successfully built multiple static websites using HTML and CSS, demonstrating strong understanding of structure, layout, and styling.</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2026</div>
+                    <div class="achievement-content">
+                        <h4>Developed Personal Portfolio Website</h4>
+                        <p>Designed and developed a professional portfolio website with responsive design, contact information, and clean visual presentation.</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2026</div>
+                    <div class="achievement-content">
+                        <h4>Recognized for Dedication and Leadership</h4>
+                        <p>Acknowledged for demonstrating a strong willingness to learn, a passionate mindset, and consistent commitment to personal growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Information</span></h2>
+            <div class="section-line"></div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I am always open to new opportunities, collaborations, and meaningful conversations. Feel free to reach out to me via email or connect with me on Instagram.</p>
+                </div>
+                <div class="contact-links">
+                
+                       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thurazaw6207@gmail.com"
+   target="_blank"
+   class="contact-link">
+    <div class="contact-icon">@</div>
+
+    <div class="contact-info">
+        <h4>Email</h4>
+        <p>thurazaw6207@gmail.com</p>
+    </div>
+</a>
+                    <a href="https://www.instagram.com/thura_zaw18?igsh=MWdsOWYyM2g5cHA5Ng==" target="_blank" class="contact-link">
+                        <div class="contact-icon">IG</div>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p>@thura_zaw18</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Thura Zaw. Built with passion, willingness, and determination. <span>All rights reserved.</span></p>
+        </div>
+    </footer>
+
+
+
+</body></html>
